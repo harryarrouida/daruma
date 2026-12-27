@@ -1,7 +1,7 @@
 {
-  "versionCode": 7,
-  "versionName": "3.1",
-  "apk": "https://raw.githubusercontent.com/harryarrouida/daruma/main/daruma-3.1.apk",
-  "sha256": "f906653b8f4467539a6ea57d13e507d458261adceb83cc302cdab21e5017b866",
-  "notes": "Sounds while you study, and updates from GitHub."
+  "versionCode": 8,
+  "versionName": "3.2",
+  "apk": "https://raw.githubusercontent.com/harryarrouida/daruma/main/daruma-3.2.apk",
+  "sha256": "52fb566699f2aaf24609565113de016e80542dcc0c5ee802ab366caec48c5053",
+  "notes": "Easier to read with large text, clearer progress marks, a tablet layout and a smaller download."
 }
